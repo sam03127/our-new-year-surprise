@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A New Year surprise</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="A little surprise for you">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600&family=Kalam:wght@400;700&family=Yeseva+One&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-s="lock">
+<div class="sky"><i></i><i></i><i></i><i></i></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<main>
+  <section id="lock" class="on" aria-labelledby="t1">
+    <img class="corner" src="art/corner.webp" alt=""><img class="corner r" src="art/corner.webp" alt="">
+    <div class="hearts" aria-hidden="true"></div>
+    <header><h1 id="t1">A little surprise for you</h1><p>Roll the numbers to our secret code</p><p id="msg" role="status"></p></header>
+    <div class="box" id="box">
+      <img class="shackle" src="art/shackle.webp" alt="">
+      <img class="body" src="art/lockbody.webp" alt="A gold and red heart padlock">
+      <div class="dials" id="dials" role="group" aria-label="Lock code"></div>
+    </div>
+    <form id="open"><button class="go" id="openbtn">Open the lock</button></form>
+    <img class="bear a" src="art/bearA.webp" alt="A teddy bear holding a red heart"><img class="bear b" src="art/bearB.webp" alt="A cream teddy bear holding roses">
+  </section>
+
+  <section id="pics" aria-labelledby="t2">
+    <header><h2 id="t2">My favourite view is you</h2><p>Swipe through, and tap one to see it whole</p></header>
+    <ul class="line" id="line" tabindex="0" aria-label="Photos"></ul>
+    <nav><button class="rnd" id="prev" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><span id="count"></span><button class="rnd" id="next" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></nav>
+    <button class="go" id="tofilm">Play our video</button>
+  </section>
+
+  <section id="film" aria-labelledby="t3">
+    <header><h2 id="t3">Now showing: us</h2></header>
+    <div class="screen"><video id="vid" controls playsinline preload="auto"></video></div>
+    <button class="go" id="toletter">There is a letter for you</button>
+    <img class="seats" src="art/back.webp" alt="Two teddy bears cuddled up, watching the screen">
+  </section>
+
+  <section id="letter" aria-labelledby="t4">
+    <header id="lh"><h2 id="t4">One last thing before midnight</h2><p>Tap the seal to open it</p></header>
+    <button class="env" id="env" aria-label="Open the letter"><span class="back"></span><span class="peek"></span><span class="front"></span><span class="flap"></span><img src="art/seal.webp" alt=""></button>
+    <article class="paper" id="paper" hidden></article>
+    <button class="go" id="tonew" hidden>Step into the new year with me</button>
+  </section>
+
+  <section id="newyear" aria-labelledby="t5">
+    <div class="year" id="year" aria-hidden="true"></div>
+    <h2 id="t5"><span>Happy New Year,</span> <span>my love</span></h2>
+    <p id="count2"></p>
+    <img class="pair" src="art/couple.webp" alt="Two teddy bears hugging one big red heart">
+    <div class="ends"><button class="go alt" id="again">Read letter again</button><button class="go alt" id="restart">Back to the lock</button></div>
+  </section>
+</main>
+<div class="bed" aria-hidden="true"></div>
+
+<button class="rnd" id="sound" aria-label="Music" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path class="off" d="M4 4l16 16"/></svg></button>
+<div id="big" hidden role="dialog" aria-modal="true" aria-label="Photo"><img alt=""><p></p><button class="rnd" aria-label="Close photo"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+
+<script src="open.js"></script>
+</body>
+</html>
